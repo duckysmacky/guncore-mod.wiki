@@ -78,7 +78,7 @@ See [Equipment Modes](Equipment-Modes).
 
 1. Pick a game mode: `/guncore mode <ffa|tdm|hostage>`.
 2. Pick a win condition: `/guncore mode_variant <time|lives|kills>`.
-3. In team modes, each player joins a team in the menu under **Game**.
+3. In team modes, each player joins a team in the menu under **Game**. Only operators can use the other buttons there, see [Menu permissions](Commands#menu-permissions).
 4. Players choose equipment under **Equipment**.
 5. Stand everyone at their spawn and run `/guncore spawnpoint_all`.
 6. Start with `/guncore game start`.

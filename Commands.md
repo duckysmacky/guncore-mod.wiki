@@ -13,6 +13,18 @@ All commands start with `/guncore`. Commands marked **op** need operator permiss
 | `stats [player]` | Opens your profile or another player's, online or offline. The console gets a printout |
 | `help` | Lists the commands you can use |
 
+## Menu permissions
+
+| Everyone can | Only operators can |
+|---|---|
+| Choose equipment, teleport to a location, join a team, open profiles and leaderboards | Change the game mode and win condition, start, pause, end or reset a round, use the other admin buttons under **Game**, and change anything under **Settings** |
+
+> [!NOTE]
+> In Free For All there are no teams. An operator who joins a team switches the game to Team Deathmatch.
+
+> [!TIP]
+> On a singleplayer or LAN world, enable cheats to be an operator.
+
 ## Rounds (op)
 
 | Command | What it does |
